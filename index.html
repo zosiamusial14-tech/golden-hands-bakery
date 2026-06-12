@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ── SEO / Meta ─────────────────────────────────────── -->
+  <title>Golden Hands Bakery — Fresh Donuts & Pastries in Cincinnati, OH</title>
+  <meta name="description" content="Golden Hands Bakery in Fairfax, Cincinnati OH. 50–80 fresh donuts made daily — never frozen. Nut-free & peanut-free. Open Mon–Thu 5am–2pm, Fri–Sat 5am–4pm, Sun 5am–3pm. Call (513) 272-2000." />
+  <meta name="keywords" content="donuts Cincinnati, bakery Cincinnati, fresh donuts Ohio, Fairfax bakery, nut free bakery, Golden Hands Bakery, donuts near me" />
+  <link rel="canonical" href="https://goldenhandsbakery.com/" /> <!-- TODO: update with real domain -->
+
+  <!-- ── Open Graph ────────────────────────────────────── -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Golden Hands Bakery — Fresh Donuts & Pastries, Cincinnati OH" />
+  <meta property="og:description" content="Family-owned Cincinnati bakery. 50–80 fresh donuts daily — never frozen. Nut-free & peanut-free. $10 a dozen. Call (513) 272-2000." />
+  <meta property="og:image" content="assets/images/og-image.jpg" /> <!-- TODO: replace with real asset -->
+  <meta property="og:url" content="https://goldenhandsbakery.com/" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- ── Twitter Card ───────────────────────────────────── -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Golden Hands Bakery — Cincinnati's Fresh Donut Gem" />
+  <meta name="twitter:description" content="50–80 donuts made fresh daily. Nut-free. Family-owned. $10/dozen. Fairfax, Cincinnati OH." />
+  <meta name="twitter:image" content="assets/images/og-image.jpg" /> <!-- TODO: replace with real asset -->
+
+  <!-- ── Favicon ───────────────────────────────────────── -->
+  <link rel="icon" href="assets/images/favicon.png" type="image/png" /> <!-- TODO: replace with real asset -->
+
+  <!-- ── Fonts + CSS ───────────────────────────────────── -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- ── Local Business JSON-LD Schema ────────────────── -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Bakery",
+    "name": "Golden Hands Bakery",
+    "alternateName": "Golden Hands Donuts & Pastries",
+    "description": "Family-owned Cincinnati bakery specializing in 50–80 varieties of fresh-made donuts and pastries daily. Nut-free and peanut-free.",
+    "url": "https://goldenhandsbakery.com/",
+    "telephone": "+15132722000",
+    "priceRange": "$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "6016 Wooster Pike",
+      "addressLocality": "Cincinnati",
+      "addressRegion": "OH",
+      "postalCode": "45227",
+      "addressCountry": "US"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 39.1413,
+      "longitude": -84.3894
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday"],
+        "opens": "05:00",
+        "closes": "14:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Friday","Saturday"],
+        "opens": "05:00",
+        "closes": "16:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Sunday",
+        "opens": "05:00",
+        "closes": "15:00"
+      }
+    ],
+    "sameAs": [
+      "https://www.facebook.com/profile.php?id=100075963113660",
+      "https://www.instagram.com/golden_hands_bakery_/"
+    ],
+    "servesCuisine": "Bakery",
+    "hasMap": "https://maps.app.goo.gl/LLUJgXRrwyYWadvW8"
+  }
+  </script>
+</head>
+
+<body>
+
+  <!-- ══════════════════════════════════════════════════════
+       STICKY HEADER
+       ══════════════════════════════════════════════════════ -->
+  <header id="site-header" role="banner">
+    <div class="container header-inner">
+
+      <!-- Logo -->
+      <a href="#hero" class="site-logo" aria-label="Golden Hands Bakery — home">
+        <span class="logo-wheat" aria-hidden="true">🌾</span>
+        <div class="logo-text">
+          <span class="logo-name">Golden Hands</span>
+          <span class="logo-sub">Bakery · Made Fresh Daily</span>
+        </div>
+        <span class="logo-wheat" aria-hidden="true">🌾</span>
+        <!-- TODO: replace wordmark with real logo file when available -->
+      </a>
+
+      <!-- Desktop nav -->
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#featured">Menu</a>
+        <a href="#about">About</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#catering">Catering</a>
+        <a href="#visit">Visit</a>
+      </nav>
+
+      <!-- Header CTA -->
+      <div class="header-cta">
+        <a href="tel:+15132722000" class="btn-call-header" aria-label="Call Golden Hands Bakery at (513) 272-2000">
+          📞 <span class="btn-text">(513) 272-2000</span>
+        </a>
+      </div>
+
+      <!-- Hamburger -->
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Nav -->
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+    <a href="#featured">Menu</a>
+    <a href="#about">About</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#catering">Catering</a>
+    <a href="#rewards">Rewards</a>
+    <a href="#visit">Visit Us</a>
+    <a href="tel:+15132722000" style="color:#fca5a5;margin-top:8px">📞 (513) 272-2000</a>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- ══════════════════════════════════════════════════════
+         HERO
+         ══════════════════════════════════════════════════════ -->
+    <section id="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-bg-img"></div>
+        <!-- TODO: replace hero-donuts.jpg with a real high-res donut photo -->
+        <div class="hero-bg-split"></div>
+      </div>
+
+      <div class="hero-content">
+        <p class="hero-eyebrow">Cincinnati's Favorite Since Day One</p>
+
+        <h1 class="hero-title" id="hero-title">Golden Hands Bakery</h1>
+
+        <p class="hero-subtitle">Donuts &amp; Pastries · Made Fresh Every Morning</p>
+
+        <div class="hero-badges" role="list">
+          <span class="hero-badge" role="listitem">🌰 Nut-Free &amp; Peanut-Free</span>
+          <span class="hero-badge" role="listitem">❄️ Never Frozen</span>
+          <span class="hero-badge" role="listitem">🏠 Family Owned</span>
+          <span class="hero-badge" role="listitem">🍩 50–80 Varieties Daily</span>
+        </div>
+
+        <div class="hero-ctas">
+          <a href="tel:+15132722000" class="btn-primary" aria-label="Order a dozen donuts — call (513) 272-2000">
+            📞 Order a Dozen — Call Us
+          </a>
+          <a href="#featured" class="btn-secondary">View Our Menu</a>
+        </div>
+
+        <div class="hero-hours-pill" aria-live="polite">
+          <span class="hours-dot" id="hours-dot" aria-hidden="true"></span>
+          <span id="hours-status">Checking hours…</span>
+        </div>
+      </div>
+
+      <div class="hero-checker" aria-hidden="true"></div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+         TRUST BADGES / WHY GOLDEN HANDS
+         ══════════════════════════════════════════════════════ -->
+    <section id="why-us" aria-labelledby="why-us-heading">
+      <div class="container">
+        <h2 class="sr-only" id="why-us-heading">Why Golden Hands Bakery</h2>
+        <div class="trust-grid" role="list">
+
+          <div class="trust-card fade-up" role="listitem">
+            <div class="trust-icon" aria-hidden="true">🌅</div>
+            <div class="trust-title">Fresh Every Morning</div>
+            <div class="trust-desc">Baked from scratch before dawn, every single day. We never freeze a thing.</div>
+          </div>
+
+          <div class="trust-card fade-up" role="listitem">
+            <div class="trust-icon" aria-hidden="true">🌰</div>
+            <div class="trust-title">Nut &amp; Peanut Free</div>
+            <div class="trust-desc">Our bakery is completely nut-free and peanut-free — safe for the whole family.</div>
+          </div>
+
+          <div class="trust-card fade-up" role="listitem">
+            <div class="trust-icon" aria-hidden="true">🏠</div>
+            <div class="trust-title">Family Owned</div>
+            <div class="trust-desc">A local Cincinnati gem, not a chain. Real people, real recipes, real love.</div>
+          </div>
+
+          <div class="trust-card fade-up" role="listitem">
+            <div class="trust-icon" aria-hidden="true">🎁</div>
+            <div class="trust-title">Rewards Program</div>
+            <div class="trust-desc">Sign up and earn perks on every visit. Regulars get the good stuff first.</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+         FEATURED / BESTSELLERS
+         ══════════════════════════════════════════════════════ -->
+    <section id="featured" class="section-pad" aria-labelledby="featured-heading">
+      <div class="container">
+        <div class="featured-header fade-up">
+          <p class="section-sub">Crowd Favorites</p>
+          <h2 class="section-heading" id="featured-heading">Our Bestsellers</h2>
+          <div class="wheat-divider"><span>Get here early — these sell out</span></div>
+          <p style="color:#555;margin-top:12px;font-size:.95rem;max-width:560px;margin-left:auto;margin-right:auto">
+            We make 50–80 different donuts every morning. These are the ones people drive across Cincinnati for.
+          </p>
+        </div>
+
+        <div class="featured-grid fade-up" id="featured-grid" role="list" aria-label="Featured bakery items">
+          <!-- Populated by main.js -->
+        </div>
+
+        <div style="text-align:center;margin-top:40px" class="fade-up">
+          <a href="#menu" class="btn-red">See Full Menu ↓</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+         FULL MENU
+         ══════════════════════════════════════════════════════ -->
+    <section id="menu" aria-labelledby="menu-heading">
+      <div class="container">
+
+        <div class="menu-header fade-up">
+          <p class="section-sub">Full Selection</p>
+          <h2 class="section-heading" id="menu-heading">Today's Menu</h2>
+        </div>
+
+        <div class="menu-freshness fade-up" aria-label="Freshness note">
+          ⚡ Made fresh this morning · Selection varies daily · Arrive early for best selection
+        </div>
+
+        <div class="menu-categories" id="menu-categories" aria-label="Menu by category">
+          <!-- Populated by main.js from data.js -->
+        </div>
+
+        <div class="menu-cta-box fade-up">
+          <h3>A dozen for $10?</h3>
+          <!-- TODO: verify current dozen price -->
+          <p>Mix any 12 donuts — glazed, filled, specialty, you name it. Call ahead for large orders.</p>
+          <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+            <a href="tel:+15132722000" class="btn-white" aria-label="Call to order donuts at (513) 272-2000">
+              📞 Call to Order: (513) 272-2000
+            </a>
+            <a href="#catering" class="btn-white" style="background:transparent;border:2px solid rgba(255,255,255,.5);color:var(--white)">
+              Catering Inquiry
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+         ABOUT
+         ══════════════════════════════════════════════════════ -->
+    <section id="about" class="section-pad" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about-grid">
+
+          <div class="about-img-wrap fade-up" aria-label="Golden Hands Bakery storefront">
+            <!-- TODO: replace with real storefront or baker photo -->
+            <span style="font-size:6rem" aria-hidden="true">🏪</span>
+            <div class="about-frame" aria-hidden="true"></div>
+          </div>
+
+          <div class="about-text fade-up">
+            <p class="section-sub">Our Story</p>
+            <h2 class="section-heading" id="about-heading">A Cincinnati Family Tradition</h2>
+
+            <p>
+              Golden Hands Bakery isn't just a donut shop — it's a neighborhood institution tucked into Fairfax on Wooster Pike. Every morning before the sun comes up, our bakers are already at work, rolling, proofing, and frying each batch by hand.
+            </p>
+            <p>
+              We make 50 to 80 different donuts every single day. Not yesterday's donuts. Not frozen and reheated. <strong>Fresh, from scratch, this morning.</strong> When we sell out — and we do sell out — that's it until tomorrow. That's how it should be.
+            </p>
+            <p>
+              We're proud to be a completely <strong>nut-free and peanut-free</strong> bakery. Families with allergies come from all over Cincinnati knowing they can relax and enjoy without worry. That matters to us.
+            </p>
+            <p>
+              Come in, say hello. We remember our regulars' orders. That's the Golden Hands way.
+            </p>
+
+            <div class="about-promise" role="note" aria-label="Our promise">
+              <span class="about-promise-icon" aria-hidden="true">🤝</span>
+              <div class="about-promise-text">
+                Our Promise: Every item you buy from us was baked this morning.<br>
+                We never freeze. We never compromise.
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+         REVIEWS / SOCIAL PROOF
+         ══════════════════════════════════════════════════════ -->
+    <section id="reviews" aria-labelledby="reviews-heading">
+      <div class="container section-pad">
+
+        <div class="reviews-header fade-up">
+          <p class="section-sub">What Cincinnati is Saying</p>
+          <h2 class="section-heading" id="reviews-heading">Loved by the Neighborhood</h2>
+          <div class="wheat-divider" style="--wheat:#fff"><span style="color:rgba(255,255,255,.6)">★★★★★ on Google, Yelp &amp; Nextdoor</span></div>
+        </div>
+
+        <div class="reviews-grid" id="reviews-grid" role="list" aria-label="Customer reviews">
+          <!-- Populated by main.js -->
+        </div>
+
+        <div class="reviews-links">
+          <a href="https://www.google.com/maps/place/Golden+Hands+Bakery" target="_blank" rel="noopener noreferrer" class="btn-outline-white" aria-label="Read reviews on Google (opens in new tab)">
+            ⭐ Google Reviews
+          </a>
+          <a href="https://www.yelp.com/biz/golden-hands-bakery-cincinnati" target="_blank" rel="noopener noreferrer" class="btn-outline-white" aria-label="Read reviews on Yelp (opens in new tab)">
+            ⭐ Yelp Reviews
+          </a>
+          <a href="https://www.instagram.com/golden_hands_bakery_/" target="_blank" rel="noopener noreferrer" class="btn-outline-white" aria-label="Follow us on Instagram (opens in new tab)">
+            📸 Instagram
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+         CATERING / LARGE ORDERS
+         ══════════════════════════════════════════════════════ -->
+    <section id="catering" class="section-pad" aria-labelledby="catering-heading">
+      <div class="container">
+        <div class="catering-inner">
+
+          <div class="catering-text fade-up">
+            <p class="section-sub">Large Orders &amp; Events</p>
+            <h2 class="section-heading" id="catering-heading">Feed the Whole Crew</h2>
+
+            <p>
+              Office meetings. Birthday parties. Church brunches. School events. Whatever the occasion, a box of Golden Hands donuts makes it better.
+            </p>
+            <p>
+              We handle bulk orders of any size — just call ahead or fill out the form and we'll confirm everything for you.
+            </p>
+
+            <div class="catering-perks" role="list">
+              <div class="catering-perk" role="listitem">
+                <span class="catering-perk-icon" aria-hidden="true">📦</span>
+                Mix-and-match any varieties
+              </div>
+              <div class="catering-perk" role="listitem">
+                <span class="catering-perk-icon" aria-hidden="true">⏰</span>
+                Ready fresh at your pick-up time
+              </div>
+              <div class="catering-perk" role="listitem">
+                <span class="catering-perk-icon" aria-hidden="true">🏢</span>
+                Office &amp; event packages available
+              </div>
+              <div class="catering-perk" role="listitem">
+                <span class="catering-perk-icon" aria-hidden="true">🍩</span>
+                $10/dozen (10+ dozen — call for pricing) <!-- TODO: verify prices -->
+              </div>
+            </div>
+
+            <a href="tel:+15132722000" class="btn-red" aria-label="Call to place a catering order at (513) 272-2000">
+              📞 Call to Place a Large Order
+            </a>
+          </div>
+
+          <!-- Catering Inquiry Form -->
+          <!-- TODO: Replace YOUR_FORM_ID in main.js with a real Formspree form ID -->
+          <div class="catering-form-wrap fade-up">
+            <h3>Quick Inquiry</h3>
+            <form id="catering-form" novalidate aria-label="Catering inquiry form">
+              <div class="form-group">
+                <label for="catering-name">Your Name *</label>
+                <input type="text" id="catering-name" name="name" required autocomplete="name" placeholder="Jane Smith" />
+              </div>
+              <div class="form-group">
+                <label for="catering-phone">Phone Number *</label>
+                <input type="tel" id="catering-phone" name="phone" required autocomplete="tel" placeholder="(513) 555-0000" />
+              </div>
+              <div class="form-group">
+                <label for="catering-date">Pick-Up Date *</label>
+                <input type="date" id="catering-date" name="date" required />
+              </div>
+              <div class="form-group">
+                <label for="catering-qty">Approximate Quantity</label>
+                <select id="catering-qty" name="quantity">
+                  <option value="">Select quantity…</option>
+                  <option value="1-3 dozen">1–3 dozen</option>
+                  <option value="4-9 dozen">4–9 dozen</option>
+                  <option value="10+ dozen">10+ dozen</option>
+                  <option value="not sure">Not sure yet</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="catering-notes">Special Requests</label>
+                <textarea id="catering-notes" name="notes" placeholder="Any specific flavors, dietary needs, or questions…"></textarea>
+              </div>
+              <button type="submit" class="btn-red form-submit">Send Inquiry</button>
+              <p class="form-note">Or just call us directly: <a href="tel:+15132722000" style="color:var(--red);font-weight:700">(513) 272-2000</a></p>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+         REWARDS SIGN-UP
+         ══════════════════════════════════════════════════════ -->
+    <section id="rewards" aria-labelledby="rewards-heading">
+      <div class="container section-pad">
+        <div class="rewards-inner fade-up">
+          <div class="rewards-icon" aria-hidden="true">🎁</div>
+          <p class="section-sub" style="color:var(--blue)">Loyalty Rewards</p>
+          <h2 class="section-heading" id="rewards-heading">Join the Rewards Club</h2>
+          <p>Be first to hear about new flavors, specials, and members-only deals. Sign up takes 10 seconds.</p>
+
+          <!-- TODO: wire to email marketing platform — see README.md -->
+          <form class="rewards-form" id="rewards-form" novalidate aria-label="Rewards sign-up form">
+            <input
+              type="email"
+              name="email"
+              placeholder="your@email.com"
+              required
+              autocomplete="email"
+              aria-label="Email address for rewards sign-up"
+            />
+            <button type="submit">Sign Up</button>
+          </form>
+
+          <p class="rewards-disclaimer">No spam. Unsubscribe anytime. Just donut updates.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+         VISIT US
+         ══════════════════════════════════════════════════════ -->
+    <section id="visit" class="section-pad" aria-labelledby="visit-heading">
+      <div class="container">
+
+        <div style="text-align:center;margin-bottom:48px" class="fade-up">
+          <p class="section-sub">Find Us</p>
+          <h2 class="section-heading" id="visit-heading">Come See Us</h2>
+          <div class="wheat-divider"><span>Fairfax · Cincinnati · Ohio</span></div>
+        </div>
+
+        <div class="visit-grid">
+
+          <div class="fade-up">
+
+            <div class="visit-detail">
+              <span class="visit-detail-icon" aria-hidden="true">📍</span>
+              <div>
+                <div class="visit-detail-label">Address</div>
+                <div class="visit-detail-value">
+                  <a href="https://maps.app.goo.gl/LLUJgXRrwyYWadvW8" target="_blank" rel="noopener noreferrer" aria-label="Open Golden Hands Bakery in Google Maps">
+                    6016 Wooster Pike<br>Cincinnati, OH 45227 (Fairfax)
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="visit-detail">
+              <span class="visit-detail-icon" aria-hidden="true">📞</span>
+              <div>
+                <div class="visit-detail-label">Phone</div>
+                <div class="visit-detail-value">
+                  <a href="tel:+15132722000">(513) 272-2000</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="visit-detail">
+              <span class="visit-detail-icon" aria-hidden="true">🕐</span>
+              <div>
+                <div class="visit-detail-label">Hours</div>
+                <div class="visit-detail-value">
+                  <table class="hours-table" aria-label="Bakery hours">
+                    <tbody id="hours-table-body">
+                      <!-- Populated by main.js -->
+                    </tbody>
+                  </table>
+                  <p style="font-size:.78rem;color:#888;margin-top:8px;font-style:italic">
+                    ⚡ Popular items sell out by midday — arrive early for the best selection!
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="visit-detail">
+              <span class="visit-detail-icon" aria-hidden="true">🅿️</span>
+              <div>
+                <div class="visit-detail-label">Parking</div>
+                <div class="visit-detail-value">Free parking available in our lot off Wooster Pike.</div>
+                <!-- TODO: confirm parking details with the business -->
+              </div>
+            </div>
+
+            <div class="visit-call-cta">
+              <a href="tel:+15132722000" class="btn-red" style="display:inline-flex" aria-label="Call Golden Hands Bakery at (513) 272-2000">
+                📞 Call (513) 272-2000
+              </a>
+            </div>
+
+          </div>
+
+          <!-- Google Map Embed -->
+          <div class="map-wrap fade-up">
+            <!-- TODO: Replace YOUR_API_KEY with a real Google Maps Embed API key -->
+            <iframe
+              title="Golden Hands Bakery on Google Maps"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3094.5!2d-84.3894!3d39.1413!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNikwMTYgV29vc3RlciBQaWtlLCBDaW5jaW5uYXRpLCBPSCA0NTIyNw!5e0!3m2!1sen!2sus!4v1"
+              width="100%"
+              height="100%"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              aria-label="Map showing Golden Hands Bakery at 6016 Wooster Pike, Cincinnati OH"
+            ></iframe>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══════════════════════════════════════════════════════
+       FOOTER
+       ══════════════════════════════════════════════════════ -->
+  <footer id="site-footer" role="contentinfo">
+    <div class="footer-checker" aria-hidden="true"></div>
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+          <div class="site-logo" style="margin-bottom:12px">
+            <span class="logo-wheat" aria-hidden="true">🌾</span>
+            <div class="logo-text">
+              <span class="logo-name">Golden Hands</span>
+              <span class="logo-sub">Bakery · Made Fresh Daily</span>
+            </div>
+            <span class="logo-wheat" aria-hidden="true">🌾</span>
+          </div>
+          <p>Cincinnati's family-owned donut & pastry shop. 50–80 varieties made fresh every morning. Never frozen, never rushed.</p>
+          <div class="footer-social" aria-label="Social media links">
+            <a href="https://www.facebook.com/profile.php?id=100075963113660" target="_blank" rel="noopener noreferrer" aria-label="Golden Hands Bakery on Facebook">f</a>
+            <a href="https://www.instagram.com/golden_hands_bakery_/" target="_blank" rel="noopener noreferrer" aria-label="Golden Hands Bakery on Instagram">ig</a>
+          </div>
+        </div>
+
+        <!-- Visit -->
+        <div class="footer-col">
+          <h4>Visit Us</h4>
+          <ul>
+            <li><a href="https://maps.app.goo.gl/LLUJgXRrwyYWadvW8" target="_blank" rel="noopener noreferrer">6016 Wooster Pike</a></li>
+            <li><a href="https://maps.app.goo.gl/LLUJgXRrwyYWadvW8" target="_blank" rel="noopener noreferrer">Cincinnati, OH 45227</a></li>
+            <li><a href="tel:+15132722000">(513) 272-2000</a></li>
+          </ul>
+        </div>
+
+        <!-- Hours -->
+        <div class="footer-col">
+          <h4>Hours</h4>
+          <ul style="font-size:.82rem;color:rgba(255,255,255,.55)">
+            <li>Mon–Thu: 5am–2pm</li>
+            <li>Fri–Sat: 5am–4pm</li>
+            <li>Sunday: 5am–3pm</li>
+          </ul>
+        </div>
+
+        <!-- Quick links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#featured">Our Menu</a></li>
+            <li><a href="#catering">Catering</a></li>
+            <li><a href="#rewards">Rewards</a></li>
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="footer-year"></span> Golden Hands Bakery · All rights reserved</p>
+        <p>6016 Wooster Pike · Fairfax, Cincinnati OH 45227 · <a href="tel:+15132722000" style="color:rgba(255,255,255,.5)">(513) 272-2000</a></p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ══════════════════════════════════════════════════════
+       FLOATING MOBILE CTA
+       ══════════════════════════════════════════════════════ -->
+  <a href="tel:+15132722000" class="mobile-cta-float" aria-label="Call Golden Hands Bakery to order">
+    📞 Call to Order
+  </a>
+
+  <!-- ── Scripts ───────────────────────────────────────── -->
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    // Footer year
+    document.getElementById('footer-year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
